@@ -53,4 +53,41 @@
    height: 650px;
     object-fit: cover;
 }
+.principal img{
+    width: 400px;
+    height: auto;
+    padding:5%;
+    border-radius: 40%;
+}
+.principal{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 70px 20px 100px 20px;
+}
+.first-page
+,.second-page{
+display: flex;
+align-items: center;
+}
 
+.cartaz1{
+    background-color: #FF9FC5;
+    width: 400px;
+    margin-left: 600px;
+    padding: 10px;
+}
+.cartaz1 h1{
+    text-align: center;
+}
+.cartaz2{
+    background-color: #FF9FC5;
+    width: 400px;
+    padding: 10px;
+}
+.cartaz2 h1{
+    text-align: center;
+}
+.img2 img{
+    margin-left: 600px;
+}
