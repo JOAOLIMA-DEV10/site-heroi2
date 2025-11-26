@@ -48,3 +48,8 @@
     text-decoration: none;
     color:#602540;
 }
+.hero img{
+   width: 100%;
+   height: 650px;
+    object-fit: cover;
+}
